@@ -1,0 +1,114 @@
+section {
+
+    .links {
+        position: absolute;
+        margin-left: -1380px;
+        margin-top: 648px;
+        cursor: pointer;
+    }
+
+    .sec2 {
+        div {
+            text-align: center;
+            font-size: 18px;
+            height: 248px;
+            width: 559px;
+            margin-left: 419px;
+            margin-top: 60px;
+            margin-bottom: 30px;
+
+            img {
+                width: 224px;
+                height: 158px;
+                margin-top: 20px;
+            }
+        }
+    }
+
+    .sec3 {
+        display: flex;
+
+        .div {
+            width: 590px;
+            height: 415px;
+            margin-left: 60px;
+
+            h1 {
+                margin-top: 20px;
+            }
+
+            div {
+                width: 590px;
+                height: 150px;
+                background-color: #C8EAFF;
+                padding-top: 32px;
+                padding-left: 40px;
+                border-top-left-radius: 40px;
+                border-top-right-radius: 40px;
+            }
+        }
+    }
+
+    .sec4 {
+        margin-top: 150px;
+    }
+
+    .sec5 {
+        margin-top: 60px;
+        margin-left: 50px;
+        margin-bottom: 100px;
+    }
+
+    .sec6 {
+        background-image: var(--background-url);
+        background-size: cover;
+        height: 100vh;
+        width: 1440px;
+        height: 560px;
+
+        .cont {
+            height: 126px;
+            width: 802;
+
+            h1 {
+                margin-left: 310px;
+                text-align: center;
+                color: white;
+                margin-top: 60px;
+
+            }
+
+            h4 {
+                margin-left: 110px;
+                color: white;
+            }
+        }
+
+        .form {
+            margin-left: 120px;
+
+            input {
+                background-color: #D9D9D9;
+                border: none;
+                width: 363px;
+                height: 71px;
+                border-radius: 20px;
+                padding-left: 40px;
+                font-size: 20px;
+                margin-right: 50px;
+                margin-top: 150px;
+
+            }
+
+            button {
+                background-color: #0B0E66;
+                border: #26C7EA 1px solid;
+                color: #26C7EA;
+                font-size: 20px;
+                width: 363px;
+                height: 71px;
+                border-radius: 20px;
+            }
+        }
+    }
+}

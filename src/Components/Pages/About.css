@@ -1,0 +1,33 @@
+section {
+    .main {
+        button {
+            width: 340px;
+            height: 120px;
+            font-size: 48px;
+            margin-left: 550px;
+        }
+    }
+
+    .sec2 {
+        .cont {
+            display: block;
+            width: 927px;
+            margin-left: 256px;
+
+            p {
+                margin-top: 15px;
+            }
+        }
+
+        img {
+            margin-top: -120px;
+            margin-left: 150px;
+        }
+        .teach{
+            margin-left: 50px;
+        }
+        .last{
+            margin-left: 50px;
+        }
+    }
+}

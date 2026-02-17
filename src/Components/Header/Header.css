@@ -1,0 +1,27 @@
+header {
+  background-color: #3576C6;
+  gap: 16px;
+  width: 1440px;
+  height: 150px;
+  display: flex;
+
+  nav {
+    margin-right: 270px;
+  }
+
+  .logo {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    margin-left: 100px;
+  }
+  button{
+    background-color: #0B0E66;
+    border: none;
+    color: #26C7EA;
+    font-size: 20px;
+    width: 197px;
+    height: 49px;
+    margin-top: 51px;
+  }
+}

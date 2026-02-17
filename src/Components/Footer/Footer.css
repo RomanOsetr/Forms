@@ -1,0 +1,68 @@
+footer {
+  width: 1440px;
+  height: 243px;
+  display: flex;
+  background: #3576C6;
+  color: white;
+
+  .logo {
+    width: 224px;
+    height: 158px;
+    margin-top: 28px;
+    margin-left: 99px;
+  }
+
+  .cont1 {
+    width: 281px;
+    height: 177px;
+    margin-left: 164px;
+    margin-top: 40px;
+
+    span {
+      color: #26C7EA;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+    .links {
+      width: 164px;
+      height: 30px;
+      margin-top: 30px;
+      span{
+        color: #26C7EA;
+      }
+    }
+  }
+  .contacts{
+    width: 457px;
+    height: 156px;
+    margin-top: 40px;
+    margin-left: 122px;
+    h3{
+      margin-bottom: 10px;
+    }
+    p{
+      margin-bottom: 10px;
+    }
+    span{
+      color: #26C7EA;
+    }
+
+    div{
+      .o{
+        position: absolute;
+        margin-left: -45px;
+        margin-top: -125px;
+      }
+      .t{
+        position: absolute;
+        margin-left: -45px;
+        margin-top: -45px;
+      }
+    }
+  }
+}
